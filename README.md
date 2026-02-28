@@ -1,3 +1,2 @@
 # terraform-remote-backend
-<img width="778" height="1019" alt="image" src="https://github.com/user-attachments/assets/9e9e9a50-2ea6-45ba-ae5d-80ffadba7b4c" />
-
+<img width="390" height="449" alt="Screenshot 2026-02-28 at 4 02 09 PM" src="https://github.com/user-attachments/assets/eac9ab4d-84c4-4864-a029-f26d274e8acb" />
